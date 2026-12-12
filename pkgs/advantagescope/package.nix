@@ -40,13 +40,13 @@
 }:
 let
   pname = "advantagescope";
-  version = "27.0.0-beta-1";
+  version = "26.0.2";
 
   src = fetchFromGitHub {
     owner = "Mechanical-Advantage";
     repo = "AdvantageScope";
     tag = "v${version}";
-    hash = "sha256-llBMcVBswT1m5xp2c8xmRiihce74aruoSbtYXZy5xBs=";
+    hash = "sha256-w12dxJyR+HmCKb1TE+W5qfd1Uyf+wam0AGachv7UbjI=";
   };
 
   patches = [
